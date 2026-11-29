@@ -1,7 +1,8 @@
+
 # Hi, I'm Mohammad Sufiyan 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;Exploring+AI+%26+Generative+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Data+Scientist;Python+%7C+SQL+%7C+Machine+Learning;Exploring+AI+%26+Generative+AI" alt="Typing SVG" />
 </p>
 
 <table>
@@ -10,13 +11,13 @@
 
 ## 👨‍💻 About Me
 
-I am an aspiring Data Scientist with a strong interest in Data Science, Machine Learning, and Artificial Intelligence.
+I am a Computer Science student with a strong interest in Data Science, Machine Learning, and Artificial Intelligence.
 
 - 🎓 Pursuing B.Tech in Computer Science.
-- 🐍 Learning Python and its libraries.
-- 📊 Working with NumPy, Pandas, Matplotlib, and Seaborn.
-- 🗄️ Practising SQL and Excel for data analysis.
-- 🤖 Learning and practising Machine Learning algorithms.
+- 🐍 Working with Python and its libraries.
+- 📊 Using NumPy, Pandas, Matplotlib, and Seaborn.
+- 🗄️ Practising SQL and data analysis.
+- 🤖 Building Machine Learning projects.
 - 🧠 Exploring NLP, Deep Learning, Generative AI, LLMs, and RAG.
 - 🎯 Focused on improving my skills and building real-world projects.
 
@@ -28,6 +29,16 @@ I am an aspiring Data Scientist with a strong interest in Data Science, Machine 
 </td>
 </tr>
 </table>
+
+## 🌐 My Portfolio
+
+<p align="center">
+  <a href="https://mohammad-sufiyan-ml.framer.website/">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-36BCF7?style=for-the-badge&logo=framer&logoColor=white" />
+  </a>
+</p>
+
+Explore my Machine Learning projects, technical skills, and live applications.
 
 ## 🛠️ Skills & Technologies
 
